@@ -1,0 +1,1 @@
+# minatoh-resource-test
